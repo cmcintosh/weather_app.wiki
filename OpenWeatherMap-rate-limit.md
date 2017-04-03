@@ -1,0 +1,1 @@
+the rate limit (no more than) - 60 calls per minute
